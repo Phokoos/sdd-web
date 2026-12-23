@@ -16,7 +16,7 @@ Spec ─gate→ Plan ─gate→ Build → Review ─gate→ owner reads the code
 
 | Stage | Instructions | Artifact | Stop for approval |
 |---|---|---|---|
-| Init | `workflow/init.md` | `context/`, `AGENTS.md` | yes |
+| Init | `workflow/init.md` | `context/`, `AGENTS.md`, stack skills | yes |
 | 1. Spec | `workflow/1-spec.md` | `spec.md` | yes |
 | 2. Plan | `workflow/2-plan.md` | `plan.md` | yes |
 | 3. Build | `workflow/3-build.md` | results go into `plan.md` | no, go straight to Review |
@@ -61,5 +61,7 @@ Artifacts are written in Ukrainian; code, identifiers and commands stay in Engli
 | Plan | `ponytail` | |
 | Build | `ponytail` | UI: `frontend-design`, `emil-design-eng`, `bento`; browser check: `run`, `claude-in-chrome` |
 | Review | `code-review`, `ponytail-review`, `ponytail-debt` | UI: `web-design-guidelines` |
+
+In Plan, Build and Review also use the stack skills that Init added to the skills table in `AGENTS.md`, when the change touches their technology.
 
 `grill-me` and `security-audit` can be started only by the owner. `grilling` is the same interview as `grill-me`, and an agent can start it. `improve-animations` and `ponytail-audit` look at the whole project, so they stay outside the stages; Review reminds the owner about them.
