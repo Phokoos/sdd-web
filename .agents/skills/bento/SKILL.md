@@ -6,7 +6,7 @@ metadata:
   author: typeui.sh
 ---
 
-<!-- TYPEUI_SH_MANAGED_START -->
+<!-- Adapted from bergside/awesome-design-skills (MIT): palette and fonts removed. -->
 # Bento Design System Skill (Universal)
 
 ## Mission
@@ -18,10 +18,8 @@ The bento box style is an innovative design approach that uses a grid layout to 
 
 ## Style Foundations
 - Visual style: modern, clean
-- Typography scale: 12/14/16/20/24/32 | Fonts: primary=Inter, display=Inter, mono=JetBrains Mono | weights=100, 200, 300, 400, 500, 600, 700, 800, 900
-- Color palette: primary, neutral, success, warning, danger | Tokens: primary=#FAD4C0, secondary=#80A1C1, success=#16A34A, warning=#D97706, danger=#DC2626, surface=#FFF5E6, text=#111827
-- Spacing scale: 4/8/12/16/24/32
-
+- Colors, fonts and type scale: always from the project (its design tokens, `context/`, the approved spec). This skill defines none. If the project has none yet, settle them with the owner first.
+- Spacing scale, if the project has no own: 4/8/12/16/24/32
 
 ## Accessibility
 WCAG 2.2 AA, keyboard-first interactions, visible focus states
@@ -79,5 +77,3 @@ When generating design-system guidance, use this structure:
 - Use "must" for non-negotiable rules and "should" for recommendations.
 - Pair every do-rule with at least one concrete don't-example.
 - If introducing a new pattern, include migration guidance for existing components.
-
-<!-- TYPEUI_SH_MANAGED_END -->
